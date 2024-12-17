@@ -22,7 +22,7 @@ public final class BoardCommandDto {
 - `final` 클래스로 선언합니다
 - `private` 생성자만 선언합니다.
 
-이 두 조치로 이 클래스는 용도 외 사용을 설계상 막아 둘 수 있습니다.  
+이 클래스의 용도 외 사용을 설계상 막아 둘 수 있습니다.  
 이 두 조치를 빠뜨려도 큰 실수를 유발하지 않습니다. 발견한 사람이 추후 추가합니다.
 
 ## 여러 Request/Response DTO의 배치
@@ -73,4 +73,12 @@ public record BoardCreateRequest(
 ) {}
 ```
 
-- 파라미터에 많은 애노테이션이 있으므로, 섹션 구분을 위해 파라미터 사이에 single blank line을 둡니다.
+- 파라미터에 많은 애노테이션이 있으므로, 섹션 구분을 위해 파라미터 사이에 빈 줄(single blank line)을 둡니다.
+
+**참고:** 유효성 오류 응답 메시지는 추후 다국어를 지원할 예정입니다. 관련 설정과 예제는 다음 링크를 참고하세요:
+
+- [Repo: 유효성 메시지 지역화 예제 (@merge-simpson)](https://github.com/merge-simpson/demo-validation-message-localization)  
+  **Quick**  
+  > [File: 응답 설정 (Java Configuration)](https://github.com/merge-simpson/demo-validation-message-localization/blob/main/src/main/java/letsdev/demo/configuration/MessageSourceConfiguration.java)  
+  > [Dir: 메시지 properties 목록](https://github.com/merge-simpson/demo-validation-message-localization/tree/main/src/main/resources/validation)  
+  > [Dir: 모듈화된 구조](https://github.com/merge-simpson/demo-validation-message-localization/blob/main/src/main/java/letsdev/demo/configuration/modular/example/README.md)  
