@@ -12,8 +12,6 @@
 
 ## To Be Reviewed
 
-- (Empty now)
-
 ---
 
 <details markdown>
