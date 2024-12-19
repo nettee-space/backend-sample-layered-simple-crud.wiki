@@ -1,9 +1,9 @@
+# DTO 매핑 전략
+
 <details markdown>
   <summary>
     <b>DTO 매핑 전략 (비교 및 채택안)</b>
   </summary>
-
-# DTO 매핑 전략
 
 > **MapStruct를 채택합니다.**
 
