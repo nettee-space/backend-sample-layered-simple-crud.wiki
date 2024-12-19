@@ -5,9 +5,9 @@
   - Controller
     - [DTO & Validation](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-&-Validation)
     - [DTO Mapper](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-Mapper)
-    - Command API
-      - Create
-      - Update & Delete
+    - [Command API](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API)
+      - [Create](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API#command-api-create)
+      - [Update & Delete](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API#command-api-update--delete)
     - Query API
   - Service
     - Interface: Use Cases
