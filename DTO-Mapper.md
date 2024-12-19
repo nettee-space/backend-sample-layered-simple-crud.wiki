@@ -94,7 +94,7 @@ dependencies {
 }
 ```
 
-> **선택 사항**
+> **선택 사항:** default component model
 > 
 > 맵 스트럭트 사용 시 component model을 "spring"으로 명시하는 작업을 생략하기 위해, **컴파일 명령**에 다음 **옵션**을 추가할 수 있습니다.
 > 
