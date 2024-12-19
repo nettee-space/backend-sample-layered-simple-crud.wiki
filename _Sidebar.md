@@ -3,7 +3,7 @@
 - [Home](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki)
 - Code Styles
   - Controller
-    - [DTO & Validation](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Code-Style:-Controller-Relatives)
+    - [DTO & Validation](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-&-Validation)
     - [DTO Mapper](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-Mapper)
     - Command API
       - Create
