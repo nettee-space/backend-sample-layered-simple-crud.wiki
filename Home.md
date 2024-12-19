@@ -7,15 +7,16 @@ Welcome to the layered simple crud wiki!
 이 위키에서 이 레포지터리에 적용된 코드 스타일과 작업 방식을 설명합니다.
 
 # Sidebar
+# Quick
 
 - [Home](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki)
 - Code Styles
   - Controller
     - [DTO & Validation](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-&-Validation)
     - [DTO Mapper](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/DTO-Mapper)
-    - Command API
-      - Create
-      - Update & Delete
+    - [Command API](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API)
+      - [Create](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API#command-api-create)
+      - [Update & Delete](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/Command-API#command-api-update--delete)
     - Query API
   - Service
     - Interface: Use Cases
