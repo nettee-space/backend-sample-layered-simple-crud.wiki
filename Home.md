@@ -1,7 +1,7 @@
 Welcome to the layered simple crud wiki!  
 환영하오!
 
-[위키 업데이트 Todos](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/_Wiki-Future-Updates)
+[위키 업데이트 계획](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/_Wiki-Future-Updates)
 
 # 소개
 
