@@ -4,6 +4,7 @@
   <summary>
     <b>DTO 매핑 전략 (비교 및 채택안)</b>
   </summary>
+  <br />
 
 다음 이유로 MapStruct를 채택했습니다.
 
