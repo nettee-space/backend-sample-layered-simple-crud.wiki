@@ -1,6 +1,8 @@
 Welcome to the layered simple crud wiki!  
 환영하오!
 
+[위키 업데이트 Todos](https://github.com/nettee-space/backend-sample-layered-simple-crud/wiki/_Wiki-Future-Updates)
+
 # 소개
 
 이 레포지터리는 레이어드 아키텍처에서의 간단한 CRUD를 다루고 있습니다.  
