@@ -1,8 +1,3 @@
-# Name Rest Controller with the Suffix "-Api"
-
-- 페이지 요청을 받는 컨트롤러는 '-Controller'로 명명
-- API 요청만 받는 컨트롤러는 '-Api'로 명명 (RestController 사용)
-
 # DTO
 
 ## DTO를 모아 두는 클래스
